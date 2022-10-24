@@ -1,4 +1,4 @@
-# Title of my Document
+![](https://github.com/Julie898/user-assistance-julie/blob/main/JuliePicture.jpg)# Title of my Document
 ## Subtitle
 Here is my documentation
 
